@@ -1,0 +1,30 @@
+# MEGATRON Configuration File
+
+api_keys:
+  virustotal: "YOUR_VIRUSTOTAL_API_KEY"
+  google_safe_browsing: "YOUR_GOOGLE_SAFE_BROWSING_API_KEY"
+  phishtank: "YOUR_PHISHTANK_API_KEY"
+
+thresholds:
+  risk_high: 0.75
+  risk_medium: 0.40
+  ml_weight: 0.6
+  rule_weight: 0.4
+
+email_monitoring:
+  enabled: false
+  imap_server: "imap.gmail.com"
+  email_address: "your_email@gmail.com"
+  password: "your_app_password"
+  check_interval: 60  # seconds
+  folder: "INBOX"
+
+alerts:
+  slack_webhook: ""
+  teams_webhook: ""
+  email_notification: ""
+
+blacklists:
+  domains: ["malicious.com", "phishing-site.net"]
+  ips: ["192.168.1.100"]
+  senders: ["attacker@bad.com"]

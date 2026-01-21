@@ -1,0 +1,12 @@
+{
+  "background": "#0B0F14",
+  "panel": "#111827",
+  "border": "#00E5FF",
+  "accent_primary": "#00FF9C",
+  "accent_secondary": "#8B5CF6",
+  "warning": "#FACC15",
+  "high": "#FB923C",
+  "critical": "#EF4444",
+  "text_primary": "#E5E7EB",
+  "text_muted": "#9CA3AF"
+}
